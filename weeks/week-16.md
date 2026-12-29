@@ -62,7 +62,7 @@ permalink: /weeks/week-16/
 ![拍攝桌面的感覺]({{ '/assets/images/week-16-03.jpg' | relative_url }})
 拍攝桌面的感覺，想做一個桌面式紀錄片
 
-紀錄片連結：[待補]
+紀錄片連結： https://drive.google.com/drive/u/0/folders/1I_SWfukyJruhKsB0ws40f_ugpGMrnMQu
 
 ## FIELDWORK BECAME FORM｜田野如何成為形式？
 
