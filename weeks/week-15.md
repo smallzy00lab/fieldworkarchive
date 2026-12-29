@@ -11,15 +11,14 @@ permalink: /weeks/week-15/
 
 ## TRACE｜痕跡
 
-![作品診所報告]({{ '/assets/images/week-15-01.jpg' | relative_url }})
-[待補照片：12/15 報告時帶去的作品或側拍]
-[待補：報告時大家的反應]
+![時間的光學對照台]({{ '/assets/images/week-15-01.jpg' | relative_url }})
+時間的光學對照台
 
-![底片物件]({{ '/assets/images/week-15-02.jpg' | relative_url }})
-[待補照片：準備展出的底片、土壤、麵團]
+![慢時間的底片]({{ '/assets/images/week-15-02.jpg' | relative_url }})
+慢時間的底片
 
-![紀錄片畫面]({{ '/assets/images/week-15-03.jpg' | relative_url }})
-[待補照片：桌面紀錄片的截圖]
+![活時間的底片]({{ '/assets/images/week-15-03.jpg' | relative_url }})
+活時間的底片
 
 ## FRICTION｜摩擦
 
